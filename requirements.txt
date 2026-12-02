@@ -1,0 +1,2 @@
+# Extras installed INTO the Airflow image (pandas, SQLAlchemy, psycopg2, requests already included).
+pytest>=8.0

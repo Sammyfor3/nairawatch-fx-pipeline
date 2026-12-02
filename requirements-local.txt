@@ -1,0 +1,7 @@
+# Only needed if you run the pipeline/tests OUTSIDE Docker (e.g. python -m nairawatch.cli).
+pandas>=2.1
+numpy
+requests>=2.31
+SQLAlchemy>=1.4,<3
+psycopg2-binary>=2.9
+pytest>=8.0
